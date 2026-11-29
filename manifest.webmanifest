@@ -1,0 +1,11 @@
+{
+  "name": "MizanBase",
+  "short_name": "MizanBase",
+  "description": "50 categories of AI and digital tools in English, Urdu and Roman Urdu.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0A1330",
+  "theme_color": "#0A1330",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
